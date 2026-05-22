@@ -1,0 +1,20 @@
+qr-barcode-generator
+├─ .gitignore
+├─ eslint.config.js
+├─ index.html
+├─ package-lock.json
+├─ package.json
+├─ project-hierarchy.txt
+├─ public
+│  ├─ favicon.svg
+│  └─ icons.svg
+├─ README.md
+├─ src
+│  ├─ App.css
+│  ├─ App.jsx
+│  ├─ assets
+│  │  ├─ hero.png
+│  │  └─ vite.svg
+│  ├─ index.css
+│  └─ main.jsx
+└─ vite.config.js
